@@ -6,3 +6,7 @@ ignore:
   - README.md
   - README.txt
   - CHANGELOG_1.1.2.txt
+
+manual-changelog:
+  filename: CHANGELOG_1.1.2.txt
+  markup-type: plain
