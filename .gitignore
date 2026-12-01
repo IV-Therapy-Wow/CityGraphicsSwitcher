@@ -1,0 +1,12 @@
+# Generated addon packages
+*.zip
+*.7z
+*.rar
+
+# Build output
+.release/
+dist/
+
+# Windows/macOS files
+Thumbs.db
+.DS_Store

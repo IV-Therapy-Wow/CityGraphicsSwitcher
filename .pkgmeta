@@ -1,0 +1,8 @@
+package-as: CityGraphicsSwitcher
+
+enable-nolib-creation: no
+
+ignore:
+  - README.md
+  - README.txt
+  - CHANGELOG_1.1.2.txt

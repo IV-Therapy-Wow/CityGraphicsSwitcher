@@ -1,0 +1,12 @@
+City Graphics Switcher 1.1.2
+
+Minimap compatibility maintenance
+
+- Registers the existing custom gear button through standard LibDataBroker and LibDBIcon, allowing Leatrix Plus to list it in Minimap Button Bag and Kept buttons.
+- LibDBIcon manages dragging, saved position, and minimap-shape placement. Existing 1.1.2 minimap angle and visibility preferences are migrated to the standard minimapPos/hide fields without resetting profiles.
+- Preserves the custom city icon, tracking ring, tooltip, click action, and drag-followed-by-click protection.
+- Hides LibDBIcon's default square background and tracking-border textures so the button keeps its existing circular appearance.
+- Uses LibDBIcon's standard Refresh API for positioning updates; no one-second minimap-position polling is used.
+- `/cgs status` reports registration and Leatrix Plus Button Bag / Kept buttons information for troubleshooting.
+
+The addon version remains 1.1.2. Existing graphics profiles and SavedVariables are preserved.

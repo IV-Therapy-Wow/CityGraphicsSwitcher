@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: City Graphics Switcher
+## Notes: Automatic city graphics switching with independent in-city and outside-city profiles.
+## Author: IV Therapy - Waffle House
+## Version: 1.1.2
+## IconTexture: Interface\AddOns\CityGraphicsSwitcher\Textures\CityGraphicsSwitcher_CityIcon.tga
+## SavedVariables: CityGraphicsSwitcherDB
+## X-Curse-Project-ID: 1813896
+
+Libs\LibStub.lua
+Libs\CallbackHandler.lua
+Libs\LibDataBroker.lua
+Libs\LibDBIcon.lua
+
+CityGraphicsSwitcher.lua
